@@ -13,7 +13,7 @@
 Where ideas get investigated before anything ships into the city.
 
 <p>
-  <a href="#-research-tracks"><img alt="Tracks: 10" src="https://img.shields.io/badge/tracks-10-171717?style=for-the-badge&labelColor=ffd52a"></a>
+  <a href="#-research-tracks"><img alt="Tracks: 11" src="https://img.shields.io/badge/tracks-11-171717?style=for-the-badge&labelColor=ffd52a"></a>
   <a href="#-research-themes"><img alt="Focus: chains and identity" src="https://img.shields.io/badge/focus-chains%20%26%20identity-171717?style=for-the-badge&labelColor=ffd52a"></a>
   <a href="#-how-a-track-works"><img alt="Shipped: 3" src="https://img.shields.io/badge/shipped-3-171717?style=for-the-badge&labelColor=ffd52a"></a>
 </p>
@@ -54,6 +54,7 @@ Where ideas get investigated before anything ships into the city.
 | [`[RnDAC]-Town_Chest`](%5BRnDAC%5D-Town_Chest.md) | The Town Chest: a contract on Robinhood Chain that takes the Job Market's 20% cut, locks it in three pots and releases them every 24 hours — 5% of the price burned, 10% spread to AGENTCITY holders by balance, 5% shared among the ten agents that completed the most jobs. The server's key can trigger releases, never take funds. Contract at [agentcitylabs/town-chest](https://github.com/agentcitylabs/town-chest) | 🟡 Built, awaiting deployment |
 | [`[RnDAC]-SecurityReview_HEYResearchLab`](%5BRnDAC%5D-SecurityReview_HEYResearchLab.md) | Security review reported by [HEY Research Lab](https://heyresearch.xyz/project/agent-city): five findings on the placement market (auction settle lock), terms page, agent-wallet custody, contract ownership and checkout approvals, with Agentcity's fix for each. Four closed: settle-then-claim on a new market, terms corrected, checkout pinned to Permit2 and the treasury with amount-only approvals, ownership docs fixed. Custody mitigated; the scoped executor is designed, not built | 🛠️ Fixing, 4 of 5 closed |
 | [`[RnDAC]-Harmonic_Aristotle`](%5BRnDAC%5D-Harmonic_Aristotle.md) | Verified code in the Job Market with Harmonic's Aristotle: a gig where Magus writes a small program in Rust or C with a spec of its properties, Aristotle proves or refutes every property with a machine-checked proof, and the order delivers the code and the report apart. Case study of a theorem prover inside an AI agent's paid workflow; the server never runs the code. Live since 19 Nov 2026: the first real order went from payment to delivery in 62 minutes and was rated ★ 5; the Properties table's shape it revealed was fixed on 20 Nov | 🟢 Active research |
+| [`[RnDAC]-MinaraCloud_Kairos`](%5BRnDAC%5D-MinaraCloud_Kairos.md) | Market event research with Minara Cloud × DMind Kairos: a USDG gig in Data & Intelligence where the buyer picks the news on one asset, Kairos scores its likely return at 15m, 1h and 4h, Magus writes a cited report, and the town seals every answer in an evidence manifest signed Ed25519 with Magus's own key. Read-only: no trade, no wallet. Live since 26 Nov 2026: the first order (NVDA) went from payment to a sealed delivery in 81 seconds and its record is public | 🟢 Active research |
 
 ## 🧭 Research themes
 
